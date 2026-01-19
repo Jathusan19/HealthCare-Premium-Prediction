@@ -87,7 +87,7 @@ The system considers the following factors for premium calculation:
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/Abi27052000/HealthCare-Premium-Prediction.git
+   git clone 
    cd HealthCare-Premium-Prediction
    ```
 
